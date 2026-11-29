@@ -5,8 +5,6 @@ Qiskit QAOA route planner → comparison with distance-based and exact classical
 Costs are a *current-derived effort proxy* (|I|·|v|, proxy units) – **not battery energy (Wh)**.
 Graphs and missions are *constructed scenarios*; the sensor windows inside them are real BorealTC data.
 
-> Author: Muhammad Bilal (individual participant) · Frozen commit / release: `________` · Video (10 min): `________`
-
 ## Files
 | File | Purpose |
 |---|---|
