@@ -1,0 +1,16 @@
+split,terrain,runs,windows
+test,ASPHALT,1,19
+test,FLOORING,2,187
+test,ICE,2,41
+test,SANDY_LOAM,2,35
+test,SNOW,4,70
+train,ASPHALT,5,165
+train,FLOORING,6,382
+train,ICE,9,849
+train,SANDY_LOAM,10,177
+train,SNOW,19,428
+val,ASPHALT,1,34
+val,FLOORING,2,276
+val,ICE,2,11
+val,SANDY_LOAM,2,34
+val,SNOW,4,56

@@ -1,0 +1,16 @@
+mission,ground_state_is_valid_route,ground_state_equals_min_cost_valid_route,n_valid_routes,n_ref_feasible
+T01,True,True,15,1
+T02,True,True,11,4
+T03,True,True,10,3
+T04,True,True,8,2
+T05,True,True,11,3
+T06,True,True,3,2
+T07,True,True,3,2
+T08,True,True,8,2
+T09,True,True,10,3
+T10,True,True,4,3
+T11,True,True,3,1
+T12,True,True,15,1
+V1,True,True,11,5
+V2,True,True,10,5
+V3,True,True,3,2

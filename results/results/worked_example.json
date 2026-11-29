@@ -1,0 +1,808 @@
+{
+ "mission": {
+  "id": "V1",
+  "scen": "SV",
+  "split": "val",
+  "start": 0,
+  "dest": 4,
+  "wp": 1,
+  "blocked": [],
+  "kind": "wp",
+  "ref_cost": [
+   4.425055118110235,
+   8.598031496062992,
+   1.852724409448819,
+   4.417716535433072,
+   6.125984251968505,
+   3.775606299212597,
+   1.019212598425196,
+   7.384267716535431,
+   4.98503937007874,
+   3.5165354330708656,
+   1.248787401574803,
+   1.612267716535432
+  ],
+  "dist": [
+   1.838582677165354,
+   5.905511811023624,
+   0.7480314960629921,
+   1.9685039370078745,
+   7.874015748031498,
+   2.7677165354330704,
+   0.7874015748031491,
+   2.9133858267716533,
+   1.9685039370078745,
+   1.9685039370078745,
+   0.8425196850393701,
+   1.1889763779527556
+  ],
+  "dur": [
+   10.0,
+   15.0,
+   5.0,
+   5.0,
+   10.0,
+   15.0,
+   10.0,
+   15.0,
+   5.0,
+   5.0,
+   5.0,
+   15.0
+  ],
+  "allowance": 17.091559055118104,
+  "usable": 15.382403149606294,
+  "time_limit": 36.0,
+  "n_struct_valid": 11,
+  "n_ref_feasible": 5,
+  "opt_state": 1093,
+  "C_opt": 8.545779527559052
+ },
+ "edges": [
+  {
+   "edge": "(0, 1)",
+   "terrain": "SNOW",
+   "n_seg": 2,
+   "prev_features": [
+    {
+     "prev_effort_mean": 1.741,
+     "prev_effort_std": 0.086,
+     "prev_ax_std": 1.125,
+     "prev_ay_std": 0.831,
+     "prev_az_std": 0.436,
+     "prev_wz_std": 0.032,
+     "prev_cur_abs_mean": 11.638,
+     "prev_vel_abs_mean": 0.299,
+     "prev_effort_per_vel": 5.819
+    },
+    {
+     "prev_effort_mean": 3.143,
+     "prev_effort_std": 0.336,
+     "prev_ax_std": 1.868,
+     "prev_ay_std": 2.256,
+     "prev_az_std": 0.899,
+     "prev_wz_std": 0.025,
+     "prev_cur_abs_mean": 13.307,
+     "prev_vel_abs_mean": 0.472,
+     "prev_effort_per_vel": 6.653
+    }
+   ],
+   "ref": 4.425055118110235,
+   "pred": 4.145728313568129,
+   "dist": 1.838582677165354,
+   "dist_cost": 2.8491410670098216
+  },
+  {
+   "edge": "(0, 2)",
+   "terrain": "SANDY_LOAM",
+   "n_seg": 3,
+   "prev_features": [
+    {
+     "prev_effort_mean": 2.956,
+     "prev_effort_std": 1.757,
+     "prev_ax_std": 2.355,
+     "prev_ay_std": 1.917,
+     "prev_az_std": 0.688,
+     "prev_wz_std": 0.045,
+     "prev_cur_abs_mean": 7.507,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 3.753
+    },
+    {
+     "prev_effort_mean": 2.231,
+     "prev_effort_std": 0.518,
+     "prev_ax_std": 2.242,
+     "prev_ay_std": 2.065,
+     "prev_az_std": 0.831,
+     "prev_wz_std": 0.066,
+     "prev_cur_abs_mean": 5.668,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 2.834
+    },
+    {
+     "prev_effort_mean": 4.812,
+     "prev_effort_std": 1.329,
+     "prev_ax_std": 2.476,
+     "prev_ay_std": 2.117,
+     "prev_az_std": 0.699,
+     "prev_wz_std": 0.053,
+     "prev_cur_abs_mean": 12.222,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 6.111
+    }
+   ],
+   "ref": 8.598031496062992,
+   "pred": 9.492130263899496,
+   "dist": 5.905511811023624,
+   "dist_cost": 9.151416703457675
+  },
+  {
+   "edge": "(1, 2)",
+   "terrain": "SNOW",
+   "n_seg": 1,
+   "prev_features": [
+    {
+     "prev_effort_mean": 2.901,
+     "prev_effort_std": 0.595,
+     "prev_ax_std": 1.785,
+     "prev_ay_std": 1.255,
+     "prev_az_std": 0.733,
+     "prev_wz_std": 0.023,
+     "prev_cur_abs_mean": 19.388,
+     "prev_vel_abs_mean": 0.299,
+     "prev_effort_per_vel": 9.694
+    }
+   ],
+   "ref": 1.852724409448819,
+   "pred": 2.3100376615814135,
+   "dist": 0.7480314960629921,
+   "dist_cost": 1.1591794491046385
+  },
+  {
+   "edge": "(1, 3)",
+   "terrain": "SNOW",
+   "n_seg": 1,
+   "prev_features": [
+    {
+     "prev_effort_mean": 4.452,
+     "prev_effort_std": 0.884,
+     "prev_ax_std": 3.123,
+     "prev_ay_std": 3.179,
+     "prev_az_std": 1.418,
+     "prev_wz_std": 0.069,
+     "prev_cur_abs_mean": 11.309,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 5.654
+    }
+   ],
+   "ref": 4.417716535433072,
+   "pred": 4.00129811093751,
+   "dist": 1.9685039370078745,
+   "dist_cost": 3.0504722344858917
+  },
+  {
+   "edge": "(1, 4)",
+   "terrain": "ASPHALT",
+   "n_seg": 2,
+   "prev_features": [
+    {
+     "prev_effort_mean": 2.952,
+     "prev_effort_std": 0.135,
+     "prev_ax_std": 1.683,
+     "prev_ay_std": 2.688,
+     "prev_az_std": 0.974,
+     "prev_wz_std": 0.02,
+     "prev_cur_abs_mean": 3.749,
+     "prev_vel_abs_mean": 1.575,
+     "prev_effort_per_vel": 1.874
+    },
+    {
+     "prev_effort_mean": 2.777,
+     "prev_effort_std": 0.153,
+     "prev_ax_std": 1.731,
+     "prev_ay_std": 3.266,
+     "prev_az_std": 0.941,
+     "prev_wz_std": 0.019,
+     "prev_cur_abs_mean": 3.527,
+     "prev_vel_abs_mean": 1.575,
+     "prev_effort_per_vel": 1.763
+    }
+   ],
+   "ref": 6.125984251968505,
+   "pred": 5.906751789891679,
+   "dist": 7.874015748031498,
+   "dist_cost": 12.201888937943567
+  },
+  {
+   "edge": "(2, 1)",
+   "terrain": "FLOORING",
+   "n_seg": 3,
+   "prev_features": [
+    {
+     "prev_effort_mean": 1.915,
+     "prev_effort_std": 0.63,
+     "prev_ax_std": 1.192,
+     "prev_ay_std": 0.803,
+     "prev_az_std": 0.469,
+     "prev_wz_std": 0.033,
+     "prev_cur_abs_mean": 7.66,
+     "prev_vel_abs_mean": 0.454,
+     "prev_effort_per_vel": 4.223
+    },
+    {
+     "prev_effort_mean": 1.171,
+     "prev_effort_std": 0.17,
+     "prev_ax_std": 0.917,
+     "prev_ay_std": 0.574,
+     "prev_az_std": 0.513,
+     "prev_wz_std": 0.014,
+     "prev_cur_abs_mean": 4.941,
+     "prev_vel_abs_mean": 0.467,
+     "prev_effort_per_vel": 2.507
+    },
+    {
+     "prev_effort_mean": 1.432,
+     "prev_effort_std": 0.283,
+     "prev_ax_std": 0.874,
+     "prev_ay_std": 0.664,
+     "prev_az_std": 0.319,
+     "prev_wz_std": 0.097,
+     "prev_cur_abs_mean": 6.844,
+     "prev_vel_abs_mean": 0.339,
+     "prev_effort_per_vel": 4.231
+    }
+   ],
+   "ref": 3.775606299212597,
+   "pred": 4.194768024516192,
+   "dist": 2.7677165354330704,
+   "dist_cost": 4.288963961687162
+  },
+  {
+   "edge": "(2, 3)",
+   "terrain": "ICE",
+   "n_seg": 2,
+   "prev_features": [
+    {
+     "prev_effort_mean": 0.701,
+     "prev_effort_std": 0.15,
+     "prev_ax_std": 0.232,
+     "prev_ay_std": 0.31,
+     "prev_az_std": 0.138,
+     "prev_wz_std": 0.005,
+     "prev_cur_abs_mean": 9.408,
+     "prev_vel_abs_mean": 0.151,
+     "prev_effort_per_vel": 4.64
+    },
+    {
+     "prev_effort_mean": 0.511,
+     "prev_effort_std": 0.097,
+     "prev_ax_std": 0.178,
+     "prev_ay_std": 0.174,
+     "prev_az_std": 0.085,
+     "prev_wz_std": 0.007,
+     "prev_cur_abs_mean": 6.493,
+     "prev_vel_abs_mean": 0.157,
+     "prev_effort_per_vel": 3.246
+    }
+   ],
+   "ref": 1.019212598425196,
+   "pred": 2.2005696814484086,
+   "dist": 0.7874015748031491,
+   "dist_cost": 1.2201888937943557
+  },
+  {
+   "edge": "(2, 4)",
+   "terrain": "SANDY_LOAM",
+   "n_seg": 3,
+   "prev_features": [
+    {
+     "prev_effort_mean": 2.168,
+     "prev_effort_std": 0.366,
+     "prev_ax_std": 1.256,
+     "prev_ay_std": 1.418,
+     "prev_az_std": 0.568,
+     "prev_wz_std": 0.037,
+     "prev_cur_abs_mean": 22.945,
+     "prev_vel_abs_mean": 0.189,
+     "prev_effort_per_vel": 11.472
+    },
+    {
+     "prev_effort_mean": 2.29,
+     "prev_effort_std": 0.14,
+     "prev_ax_std": 0.851,
+     "prev_ay_std": 0.996,
+     "prev_az_std": 0.279,
+     "prev_wz_std": 0.041,
+     "prev_cur_abs_mean": 24.233,
+     "prev_vel_abs_mean": 0.189,
+     "prev_effort_per_vel": 12.116
+    },
+    {
+     "prev_effort_mean": 2.956,
+     "prev_effort_std": 1.757,
+     "prev_ax_std": 2.355,
+     "prev_ay_std": 1.917,
+     "prev_az_std": 0.688,
+     "prev_wz_std": 0.045,
+     "prev_cur_abs_mean": 7.507,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 3.753
+    }
+   ],
+   "ref": 7.384267716535431,
+   "pred": 7.181800714050041,
+   "dist": 2.9133858267716533,
+   "dist_cost": 4.514698907039119
+  },
+  {
+   "edge": "(3, 1)",
+   "terrain": "SNOW",
+   "n_seg": 1,
+   "prev_features": [
+    {
+     "prev_effort_mean": 3.725,
+     "prev_effort_std": 0.939,
+     "prev_ax_std": 3.104,
+     "prev_ay_std": 2.912,
+     "prev_az_std": 1.548,
+     "prev_wz_std": 0.082,
+     "prev_cur_abs_mean": 9.462,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 4.731
+    }
+   ],
+   "ref": 4.98503937007874,
+   "pred": 4.09421828406483,
+   "dist": 1.9685039370078745,
+   "dist_cost": 3.0504722344858917
+  },
+  {
+   "edge": "(3, 2)",
+   "terrain": "SANDY_LOAM",
+   "n_seg": 1,
+   "prev_features": [
+    {
+     "prev_effort_mean": 2.231,
+     "prev_effort_std": 0.518,
+     "prev_ax_std": 2.242,
+     "prev_ay_std": 2.065,
+     "prev_az_std": 0.831,
+     "prev_wz_std": 0.066,
+     "prev_cur_abs_mean": 5.668,
+     "prev_vel_abs_mean": 0.787,
+     "prev_effort_per_vel": 2.834
+    }
+   ],
+   "ref": 3.5165354330708656,
+   "pred": 2.708666499535778,
+   "dist": 1.9685039370078745,
+   "dist_cost": 3.0504722344858917
+  },
+  {
+   "edge": "(3, 4)",
+   "terrain": "ICE",
+   "n_seg": 1,
+   "prev_features": [
+    {
+     "prev_effort_mean": 0.911,
+     "prev_effort_std": 0.707,
+     "prev_ax_std": 0.923,
+     "prev_ay_std": 0.751,
+     "prev_az_std": 0.313,
+     "prev_wz_std": 0.139,
+     "prev_cur_abs_mean": 4.676,
+     "prev_vel_abs_mean": 0.28,
+     "prev_effort_per_vel": 3.251
+    }
+   ],
+   "ref": 1.248787401574803,
+   "pred": 1.5259292437366998,
+   "dist": 0.8425196850393701,
+   "dist_cost": 1.3056021163599614
+  },
+  {
+   "edge": "(0, 3)",
+   "terrain": "ICE",
+   "n_seg": 3,
+   "prev_features": [
+    {
+     "prev_effort_mean": 1.249,
+     "prev_effort_std": 0.216,
+     "prev_ax_std": 0.623,
+     "prev_ay_std": 0.846,
+     "prev_az_std": 0.244,
+     "prev_wz_std": 0.352,
+     "prev_cur_abs_mean": 7.384,
+     "prev_vel_abs_mean": 0.337,
+     "prev_effort_per_vel": 3.706
+    },
+    {
+     "prev_effort_mean": 0.583,
+     "prev_effort_std": 0.005,
+     "prev_ax_std": 0.174,
+     "prev_ay_std": 0.183,
+     "prev_az_std": 0.094,
+     "prev_wz_std": 0.008,
+     "prev_cur_abs_mean": 7.399,
+     "prev_vel_abs_mean": 0.157,
+     "prev_effort_per_vel": 3.699
+    },
+    {
+     "prev_effort_mean": 0.511,
+     "prev_effort_std": 0.097,
+     "prev_ax_std": 0.178,
+     "prev_ay_std": 0.174,
+     "prev_az_std": 0.085,
+     "prev_wz_std": 0.007,
+     "prev_cur_abs_mean": 6.493,
+     "prev_vel_abs_mean": 0.157,
+     "prev_effort_per_vel": 3.246
+    }
+   ],
+   "ref": 1.612267716535432,
+   "pred": 3.5127331886160187,
+   "dist": 1.1889763779527556,
+   "dist_cost": 1.8424852296294776
+  }
+ ],
+ "params": [
+  0.038600811464407456,
+  0.08102750700125304,
+  0.9546300902636545,
+  0.84856324561601,
+  1.0830677388194143,
+  1.387728351726411
+ ],
+ "expH": 19.929598874781632,
+ "nfev": 401,
+ "depth": 52,
+ "n_rzz": 144,
+ "top_bitstrings": [
+  {
+   "bits": "101101110010",
+   "count": 10,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 32.109837731972405
+  },
+  {
+   "bits": "101110101000",
+   "count": 10,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 25.693484821720368
+  },
+  {
+   "bits": "101111000101",
+   "count": 9,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 26.15375434286462
+  },
+  {
+   "bits": "000100010000",
+   "count": 9,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 10.000970073956509
+  },
+  {
+   "bits": "001010101011",
+   "count": 9,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 31.72439192650715
+  },
+  {
+   "bits": "001011100100",
+   "count": 8,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 18.595842581131834
+  },
+  {
+   "bits": "001011010001",
+   "count": 8,
+   "path": null,
+   "reason": "extra_edges",
+   "pred_cost": 22.143516998494032
+  },
+  {
+   "bits": "110101100110",
+   "count": 8,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 27.330386347863055
+  },
+  {
+   "bits": "010000101011",
+   "count": 8,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 23.35985395665803
+  },
+  {
+   "bits": "001001110010",
+   "count": 7,
+   "path": null,
+   "reason": "flow",
+   "pred_cost": 24.502886259291554
+  }
+ ],
+ "valid_routes": [
+  {
+   "bits": "010000001001",
+   "count": 3,
+   "path": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "pred_cost": 9.67295566824234,
+   "ref_cost": 10.09155905511811,
+   "selected": true
+  },
+  {
+   "bits": "000000010001",
+   "count": 3,
+   "path": [
+    0,
+    1,
+    4
+   ],
+   "pred_cost": 10.052480103459807,
+   "ref_cost": 10.55103937007874,
+   "selected": false
+  },
+  {
+   "bits": "010001000101",
+   "count": 4,
+   "path": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_cost": 10.182264900334651,
+   "ref_cost": 8.545779527559054,
+   "selected": false
+  },
+  {
+   "bits": "100100010000",
+   "count": 3,
+   "path": [
+    0,
+    3,
+    1,
+    4
+   ],
+   "pred_cost": 13.513703262572527,
+   "ref_cost": 12.723291338582676,
+   "selected": false
+  },
+  {
+   "bits": "000010000101",
+   "count": 2,
+   "path": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "pred_cost": 13.637566689199584,
+   "ref_cost": 13.662047244094484,
+   "selected": false
+  },
+  {
+   "bits": "101000110000",
+   "count": 3,
+   "path": [
+    0,
+    3,
+    2,
+    1,
+    4
+   ],
+   "pred_cost": 16.322919502559667,
+   "ref_cost": 15.0303937007874,
+   "selected": false
+  },
+  {
+   "bits": "100110000100",
+   "count": 3,
+   "path": [
+    0,
+    3,
+    1,
+    2,
+    4
+   ],
+   "pred_cost": 17.098789848312304,
+   "ref_cost": 15.834299212598424,
+   "selected": false
+  },
+  {
+   "bits": "001010001001",
+   "count": 1,
+   "path": [
+    0,
+    1,
+    3,
+    2,
+    4
+   ],
+   "pred_cost": 18.03749363809146,
+   "ref_cost": 19.7435748031496,
+   "selected": false
+  },
+  {
+   "bits": "010000101010",
+   "count": 1,
+   "path": [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   "pred_cost": 19.214125643089893,
+   "ref_cost": 18.040141732283463,
+   "selected": false
+  },
+  {
+   "bits": "000000110010",
+   "count": 5,
+   "path": [
+    0,
+    2,
+    1,
+    4
+   ],
+   "pred_cost": 19.593650078307366,
+   "ref_cost": 18.499622047244095,
+   "selected": false
+  },
+  {
+   "bits": "000101010010",
+   "count": 4,
+   "path": [
+    0,
+    2,
+    3,
+    1,
+    4
+   ],
+   "pred_cost": 21.693670019304413,
+   "ref_cost": 20.728267716535434,
+   "selected": false
+  }
+ ],
+ "viol_counts": {
+  "flow": 1857,
+  "cycle": 42,
+  "extra_edges": 107,
+  "budget_pred": 17,
+  "ok": 15,
+  "waypoint": 10
+ },
+ "n_unique": 1002,
+ "chosen": [
+  0,
+  1,
+  3,
+  4
+ ],
+ "frac_valid_pred": 0.00732421875,
+ "frac_struct_valid": 0.015625,
+ "trace": [
+  36.32428427076012,
+  36.38461151435247,
+  36.72202705356884,
+  35.61686689862532,
+  36.48153419710043,
+  42.10505856120733,
+  34.07015175144721,
+  36.16438374065485,
+  30.894448301047415,
+  26.64474530552191,
+  41.20328867840846,
+  58.28926619463868,
+  37.58944545636532,
+  24.066549334616667,
+  28.192881275345247,
+  23.99161155439105,
+  25.411739277264825,
+  23.374499229865897,
+  24.738093423338288,
+  23.055699672373805,
+  24.345981793409152,
+  23.180473582668284,
+  23.053125506739516,
+  22.894426647237427,
+  22.91543895962129,
+  22.871861525877108,
+  22.782709095732603,
+  22.723263176037847,
+  22.766972188379153,
+  22.72348686855811,
+  22.656472700062302,
+  22.651179431553622,
+  22.677970630415302,
+  22.718771878581734,
+  22.561458504718285,
+  22.56120004366906,
+  22.46490066187201,
+  22.40104506893624,
+  22.297469737779963,
+  22.200190388713672,
+  22.03935902473327,
+  21.88134069834674,
+  21.769012357509773,
+  21.563294943390687,
+  21.702767137626317,
+  21.50249466196479,
+  21.450738288984105,
+  21.37638325502745,
+  21.539102567194757,
+  21.381070308312943,
+  21.367834398232223,
+  21.411344695528086,
+  21.342084371767,
+  21.23822711725422,
+  21.200044945462825,
+  21.189511748803085,
+  21.174210562384804,
+  21.312652252084884,
+  21.1385113998832,
+  21.053226347444124,
+  21.06701935427573,
+  21.004337493790743,
+  20.998702006299048,
+  20.92925964431007,
+  20.930150947857985,
+  20.913989516792395,
+  20.96962749866038,
+  20.910934766046516,
+  20.84434081363182,
+  20.799053784322815,
+  20.8427630308826,
+  20.79307113862547,
+  20.756872992989507,
+  20.757159776202542,
+  20.792319138037392,
+  20.71188279863585,
+  20.69763056068907,
+  20.750881334645086,
+  20.656883704191014,
+  20.622581016679415,
+  20.63937834524778,
+  20.615312740386216,
+  20.59484554623129,
+  20.606306416695453,
+  20.58181831896505,
+  20.498104314984886,
+  20.36953980338898,
+  20.3554227485497,
+  20.262835438379387,
+  20.213765254332902,
+  20.636790704278813,
+  20.24041961085362,
+  20.08688341023826,
+  20.17847518597794,
+  20.095160607691923,
+  19.994502521557333,
+  19.957302653931425,
+  20.05635326262062,
+  19.937896514981546,
+  19.929598874781632
+ ],
+ "c_opt_route": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

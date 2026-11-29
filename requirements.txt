@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+qiskit==2.6.2
+qiskit-aer==0.18.4
+playwright   # only needed for make_report.py (PDF rendering); run `playwright install chromium` once
