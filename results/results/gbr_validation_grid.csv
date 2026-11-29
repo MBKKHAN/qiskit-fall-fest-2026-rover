@@ -1,5 +1,0 @@
-config,val_MAE_mean_over_seeds
-"{""n_estimators"": 100, ""max_depth"": 2}",0.3951221055470067
-"{""n_estimators"": 200, ""max_depth"": 2}",0.3807574696658185
-"{""n_estimators"": 100, ""max_depth"": 3}",0.3773070071792233
-"{""n_estimators"": 200, ""max_depth"": 3}",0.37493794860837887
