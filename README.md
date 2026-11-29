@@ -5,7 +5,7 @@ Qiskit QAOA route planner → comparison with distance-based and exact classical
 Costs are a *current-derived effort proxy* (|I|·|v|, proxy units) – **not battery energy (Wh)**.
 Graphs and missions are *constructed scenarios*; the sensor windows inside them are real BorealTC data.
 
-> Frozen commit / release: `________`   Video (10 min): `________`   Team: `________`
+> Author: Muhammad Bilal (individual participant) · Frozen commit / release: `________` · Video (10 min): `________`
 
 ## Files
 | File | Purpose |
@@ -36,10 +36,9 @@ with 10 % reserve, time limit. QAOA (p=3, 12 qubits = one per edge) minimises a 
 final route = cheapest *predicted* cost among measured, fully valid bitstrings (rule fixed before reference costs are consulted; **no classical repair**).
 Ablation: same shots/selection with a uniform superposition (no optimisation).
 
-## Replacing the scenario with the official benchmark
-When the organisers' package (graphs, missions, splits, evaluator, templates) is available, replace `MISSIONS`, `build_scenario`/`build_mission`
-and the splits in `rover_pipeline.py`, keep the predictor and `qaoa_plan`, and map `results/routes_submission_template.csv` to their template.
+## Benchmark scope
+The organisers clarified (Discord, 28 Nov 2026) that teams may use their own dataset, route graphs and cost proxies if everything is documented. This repository uses the official BorealTC data with a documented, self-defined graph, cost proxy, missions and evaluation (see the PDF, Sections 3, 6 and 9).
 
 ## Attribution
 BorealTC (norlab-ulaval/BorealTC, MIT, LaRocque et al., IROS 2024). Qiskit, Qiskit Aer, scikit-learn, NumPy, SciPy, pandas, Matplotlib.
-Developed with AI assistance (Google Gemini for the early prototype; Claude for this pipeline and document). Team members must review and be able to explain all code.
+Developed with AI assistance (Google Gemini for the early prototype; Claude for this pipeline and document). The author reviewed the work and is responsible for it.
